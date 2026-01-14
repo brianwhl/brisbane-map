@@ -1,0 +1,1346 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_185509d5b94367e1d0f3aad92eb547ca {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_185509d5b94367e1d0f3aad92eb547ca" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_185509d5b94367e1d0f3aad92eb547ca = L.map(
+                "map_185509d5b94367e1d0f3aad92eb547ca",
+                {
+                    center: [-27.4698, 153.0251],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_15741e3bfbfe1d6a5f70b332c46c9185 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_15741e3bfbfe1d6a5f70b332c46c9185.addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+            var marker_6a2749cd422a3397ecea1faa61552f98 = L.marker(
+                [-27.4705, 153.026],
+                {
+}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+            var icon_bbe00ec6dd2630e9253485430d25ac40 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "building",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b76a97f2aae905db8f3d9df0818ed5d6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1b9e763e7b8bd3c1932dcecb09ca5792 = $(`<div id="html_1b9e763e7b8bd3c1932dcecb09ca5792" style="width: 100.0%; height: 100.0%;"><b>Brisbane CBD (다운타운)</b><br>브리즈번 중심업무지구</div>`)[0];
+                popup_b76a97f2aae905db8f3d9df0818ed5d6.setContent(html_1b9e763e7b8bd3c1932dcecb09ca5792);
+            
+        
+
+        marker_6a2749cd422a3397ecea1faa61552f98.bindPopup(popup_b76a97f2aae905db8f3d9df0818ed5d6)
+        ;
+
+        
+    
+    
+            marker_6a2749cd422a3397ecea1faa61552f98.bindTooltip(
+                `<div>
+                     Brisbane CBD
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6a2749cd422a3397ecea1faa61552f98.setIcon(icon_bbe00ec6dd2630e9253485430d25ac40);
+            
+    
+            var circle_marker_158355475a31957bc6225ecb2d568ed2 = L.circleMarker(
+                [-27.4705, 153.026],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.847, "stroke": true, "weight": 3}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+        var popup_f8cdf6de70bd261cfc13810fafb01408 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_60a67c1dfb9dcdaba53c77d1b952f2d2 = $(`<div id="html_60a67c1dfb9dcdaba53c77d1b952f2d2" style="width: 100.0%; height: 100.0%;"><b>Brisbane CBD</b><br>인구: 8,847명</div>`)[0];
+                popup_f8cdf6de70bd261cfc13810fafb01408.setContent(html_60a67c1dfb9dcdaba53c77d1b952f2d2);
+            
+        
+
+        circle_marker_158355475a31957bc6225ecb2d568ed2.bindPopup(popup_f8cdf6de70bd261cfc13810fafb01408)
+        ;
+
+        
+    
+    
+            circle_marker_158355475a31957bc6225ecb2d568ed2.bindTooltip(
+                `<div>
+                     Brisbane CBD: 8,847명
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a0cc768d120447798bef23f4bcd35294 = L.circleMarker(
+                [-27.5025, 153.1017],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.267, "stroke": true, "weight": 3}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+        var popup_09f99a3b780fdf5b3ae2d29f284058cd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1c205873399139934039d3b89a3705eb = $(`<div id="html_1c205873399139934039d3b89a3705eb" style="width: 100.0%; height: 100.0%;"><b>Carindale</b><br>인구: 10,267명</div>`)[0];
+                popup_09f99a3b780fdf5b3ae2d29f284058cd.setContent(html_1c205873399139934039d3b89a3705eb);
+            
+        
+
+        circle_marker_a0cc768d120447798bef23f4bcd35294.bindPopup(popup_09f99a3b780fdf5b3ae2d29f284058cd)
+        ;
+
+        
+    
+    
+            circle_marker_a0cc768d120447798bef23f4bcd35294.bindTooltip(
+                `<div>
+                     Carindale: 10,267명
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e6a7a5cab0637cc0f3be9d98fa0623cc = L.circleMarker(
+                [-27.5414, 153.1039],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.934, "stroke": true, "weight": 3}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+        var popup_af2abfeb1bf10e6fd5a585343a03bd9e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3022c7919f7e5b694e9f4cc7c2ad00ec = $(`<div id="html_3022c7919f7e5b694e9f4cc7c2ad00ec" style="width: 100.0%; height: 100.0%;"><b>Mansfield</b><br>인구: 8,934명</div>`)[0];
+                popup_af2abfeb1bf10e6fd5a585343a03bd9e.setContent(html_3022c7919f7e5b694e9f4cc7c2ad00ec);
+            
+        
+
+        circle_marker_e6a7a5cab0637cc0f3be9d98fa0623cc.bindPopup(popup_af2abfeb1bf10e6fd5a585343a03bd9e)
+        ;
+
+        
+    
+    
+            circle_marker_e6a7a5cab0637cc0f3be9d98fa0623cc.bindTooltip(
+                `<div>
+                     Mansfield: 8,934명
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_44f19c0435576648dfea08ff5f55b680 = L.circleMarker(
+                [-27.5491, 153.0911],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.824, "stroke": true, "weight": 3}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+        var popup_4f16ba92492940852214bfb3dffa25cf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5faa3a7235cdb4722ee7cac0a1206678 = $(`<div id="html_5faa3a7235cdb4722ee7cac0a1206678" style="width: 100.0%; height: 100.0%;"><b>Wishart</b><br>인구: 5,824명</div>`)[0];
+                popup_4f16ba92492940852214bfb3dffa25cf.setContent(html_5faa3a7235cdb4722ee7cac0a1206678);
+            
+        
+
+        circle_marker_44f19c0435576648dfea08ff5f55b680.bindPopup(popup_4f16ba92492940852214bfb3dffa25cf)
+        ;
+
+        
+    
+    
+            circle_marker_44f19c0435576648dfea08ff5f55b680.bindTooltip(
+                `<div>
+                     Wishart: 5,824명
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8889c886f1c4487f821cda19023cd132 = L.circleMarker(
+                [-27.5165, 153.0645],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.012, "stroke": true, "weight": 3}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+        var popup_5b0207687885954042bd84dad33119e8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f09f0a8860cdedf6c437b0dd61ad7724 = $(`<div id="html_f09f0a8860cdedf6c437b0dd61ad7724" style="width: 100.0%; height: 100.0%;"><b>Holland Park</b><br>인구: 5,012명</div>`)[0];
+                popup_5b0207687885954042bd84dad33119e8.setContent(html_f09f0a8860cdedf6c437b0dd61ad7724);
+            
+        
+
+        circle_marker_8889c886f1c4487f821cda19023cd132.bindPopup(popup_5b0207687885954042bd84dad33119e8)
+        ;
+
+        
+    
+    
+            circle_marker_8889c886f1c4487f821cda19023cd132.bindTooltip(
+                `<div>
+                     Holland Park: 5,012명
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2b1fd1fa1f2b4f5c300b0a16bb3c1c55 = L.circleMarker(
+                [-27.5544, 153.0761],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.387, "stroke": true, "weight": 3}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+        var popup_6fee472ceb1757d4192a73e1e4a7cdd3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_935c47b8d026c5f32f60b113bc490b7d = $(`<div id="html_935c47b8d026c5f32f60b113bc490b7d" style="width: 100.0%; height: 100.0%;"><b>Upper Mount Gravatt</b><br>인구: 9,387명</div>`)[0];
+                popup_6fee472ceb1757d4192a73e1e4a7cdd3.setContent(html_935c47b8d026c5f32f60b113bc490b7d);
+            
+        
+
+        circle_marker_2b1fd1fa1f2b4f5c300b0a16bb3c1c55.bindPopup(popup_6fee472ceb1757d4192a73e1e4a7cdd3)
+        ;
+
+        
+    
+    
+            circle_marker_2b1fd1fa1f2b4f5c300b0a16bb3c1c55.bindTooltip(
+                `<div>
+                     Upper Mount Gravatt: 9,387명
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e99b94b43d0a7a49aeb4c9ba854da0d7 = L.circleMarker(
+                [-27.457, 153.035],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.787, "stroke": true, "weight": 3}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+        var popup_72e72f1d23636527411e2b4a3eeec7ea = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_29d9acb2a627f87c4b90b28cc9bc5044 = $(`<div id="html_29d9acb2a627f87c4b90b28cc9bc5044" style="width: 100.0%; height: 100.0%;"><b>Fortitude Valley</b><br>인구: 7,787명</div>`)[0];
+                popup_72e72f1d23636527411e2b4a3eeec7ea.setContent(html_29d9acb2a627f87c4b90b28cc9bc5044);
+            
+        
+
+        circle_marker_e99b94b43d0a7a49aeb4c9ba854da0d7.bindPopup(popup_72e72f1d23636527411e2b4a3eeec7ea)
+        ;
+
+        
+    
+    
+            circle_marker_e99b94b43d0a7a49aeb4c9ba854da0d7.bindTooltip(
+                `<div>
+                     Fortitude Valley: 7,787명
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_32b4777fce256a82df35f18f5accc254 = L.circleMarker(
+                [-27.4773, 153.0196],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.738, "stroke": true, "weight": 3}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+        var popup_ff2761a79bf55f55f0080cc20143a822 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_50f8a71dda493b19aa2545b40066161c = $(`<div id="html_50f8a71dda493b19aa2545b40066161c" style="width: 100.0%; height: 100.0%;"><b>South Brisbane</b><br>인구: 8,738명</div>`)[0];
+                popup_ff2761a79bf55f55f0080cc20143a822.setContent(html_50f8a71dda493b19aa2545b40066161c);
+            
+        
+
+        circle_marker_32b4777fce256a82df35f18f5accc254.bindPopup(popup_ff2761a79bf55f55f0080cc20143a822)
+        ;
+
+        
+    
+    
+            circle_marker_32b4777fce256a82df35f18f5accc254.bindTooltip(
+                `<div>
+                     South Brisbane: 8,738명
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_432f833359ebc1a1abb56fc4ac6e2cf5 = L.circleMarker(
+                [-27.4797, 153.0368],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.062, "stroke": true, "weight": 3}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+        var popup_ed4eb6dcd07b783c4beefe0069cb5388 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b0d779eb1a7eb6082e0c21e172de0678 = $(`<div id="html_b0d779eb1a7eb6082e0c21e172de0678" style="width: 100.0%; height: 100.0%;"><b>Kangaroo Point</b><br>인구: 8,062명</div>`)[0];
+                popup_ed4eb6dcd07b783c4beefe0069cb5388.setContent(html_b0d779eb1a7eb6082e0c21e172de0678);
+            
+        
+
+        circle_marker_432f833359ebc1a1abb56fc4ac6e2cf5.bindPopup(popup_ed4eb6dcd07b783c4beefe0069cb5388)
+        ;
+
+        
+    
+    
+            circle_marker_432f833359ebc1a1abb56fc4ac6e2cf5.bindTooltip(
+                `<div>
+                     Kangaroo Point: 8,062명
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b32a915fde2d8c49f39aa97ad8f7b329 = L.circleMarker(
+                [-27.4817, 153.0089],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.423, "stroke": true, "weight": 3}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+        var popup_b3750e1d7f91bb04c9c54328da494a8a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0d5dcba1ef662925a8f116be3fa71842 = $(`<div id="html_0d5dcba1ef662925a8f116be3fa71842" style="width: 100.0%; height: 100.0%;"><b>West End</b><br>인구: 10,423명</div>`)[0];
+                popup_b3750e1d7f91bb04c9c54328da494a8a.setContent(html_0d5dcba1ef662925a8f116be3fa71842);
+            
+        
+
+        circle_marker_b32a915fde2d8c49f39aa97ad8f7b329.bindPopup(popup_b3750e1d7f91bb04c9c54328da494a8a)
+        ;
+
+        
+    
+    
+            circle_marker_b32a915fde2d8c49f39aa97ad8f7b329.bindTooltip(
+                `<div>
+                     West End: 10,423명
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_0be22836afab9bae60fdd1fcdc9a9579 = L.circleMarker(
+                [-27.5753, 153.0569],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.171, "stroke": true, "weight": 3}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+        var popup_b9d8f818ff50cfc10bed5faa3a7d4520 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4b55531182c06948e6c69f584c516a5f = $(`<div id="html_4b55531182c06948e6c69f584c516a5f" style="width: 100.0%; height: 100.0%;"><b>Sunnybank</b><br>인구: 10,171명</div>`)[0];
+                popup_b9d8f818ff50cfc10bed5faa3a7d4520.setContent(html_4b55531182c06948e6c69f584c516a5f);
+            
+        
+
+        circle_marker_0be22836afab9bae60fdd1fcdc9a9579.bindPopup(popup_b9d8f818ff50cfc10bed5faa3a7d4520)
+        ;
+
+        
+    
+    
+            circle_marker_0be22836afab9bae60fdd1fcdc9a9579.bindTooltip(
+                `<div>
+                     Sunnybank: 10,171명
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f5c790199a899cbe31c9f1d86f3a1cb2 = L.circleMarker(
+                [-27.485, 152.9908],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.433, "stroke": true, "weight": 3}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+        var popup_2f322cd9631dfc264625c5306473c575 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_34418ad1a116edec9dd37a13a7851df5 = $(`<div id="html_34418ad1a116edec9dd37a13a7851df5" style="width: 100.0%; height: 100.0%;"><b>Toowong</b><br>인구: 11,433명</div>`)[0];
+                popup_2f322cd9631dfc264625c5306473c575.setContent(html_34418ad1a116edec9dd37a13a7851df5);
+            
+        
+
+        circle_marker_f5c790199a899cbe31c9f1d86f3a1cb2.bindPopup(popup_2f322cd9631dfc264625c5306473c575)
+        ;
+
+        
+    
+    
+            circle_marker_f5c790199a899cbe31c9f1d86f3a1cb2.bindTooltip(
+                `<div>
+                     Toowong: 11,433명
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_43de4afb1f026a9ba501114997ec9af9 = L.circleMarker(
+                [-27.499, 152.9739],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.5, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.373, "stroke": true, "weight": 3}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+        var popup_860954cfda13fc7fac82e317700face7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_41335399ef40dee13906353970f85387 = $(`<div id="html_41335399ef40dee13906353970f85387" style="width: 100.0%; height: 100.0%;"><b>Indooroopilly</b><br>인구: 12,373명</div>`)[0];
+                popup_860954cfda13fc7fac82e317700face7.setContent(html_41335399ef40dee13906353970f85387);
+            
+        
+
+        circle_marker_43de4afb1f026a9ba501114997ec9af9.bindPopup(popup_860954cfda13fc7fac82e317700face7)
+        ;
+
+        
+    
+    
+            circle_marker_43de4afb1f026a9ba501114997ec9af9.bindTooltip(
+                `<div>
+                     Indooroopilly: 12,373명
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_d855c3f96c2a23df0ba68098c07bec5f = L.marker(
+                [-27.5025, 153.1017],
+                {
+}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+            var icon_07794ba1570ff153a08adb5e0689ad8b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1324e51de73542fef6577843e2987c8d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a884b59e565f2be8cdd28662376d890a = $(`<div id="html_a884b59e565f2be8cdd28662376d890a" style="width: 100.0%; height: 100.0%;"><b>Carindale (1순위)</b><br>안전, 백인 비율 높음, 쇼핑 최고 [cite: 144]</div>`)[0];
+                popup_1324e51de73542fef6577843e2987c8d.setContent(html_a884b59e565f2be8cdd28662376d890a);
+            
+        
+
+        marker_d855c3f96c2a23df0ba68098c07bec5f.bindPopup(popup_1324e51de73542fef6577843e2987c8d)
+        ;
+
+        
+    
+    
+            marker_d855c3f96c2a23df0ba68098c07bec5f.bindTooltip(
+                `<div>
+                     Carindale (1순위)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d855c3f96c2a23df0ba68098c07bec5f.setIcon(icon_07794ba1570ff153a08adb5e0689ad8b);
+            
+    
+            var marker_b9f2efdbe625113b6193f636c90863ca = L.marker(
+                [-27.5414, 153.1039],
+                {
+}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+            var icon_289341581c106e76ee01fa9c514a3477 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a3bcf06b98d5d8cea4811d9a1b1b2a0d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_23fa05b227077b534e31a3e15d0c5168 = $(`<div id="html_23fa05b227077b534e31a3e15d0c5168" style="width: 100.0%; height: 100.0%;"><b>Mansfield (2순위)</b><br>조용하고 고급 주거지역 [cite: 145, 146]</div>`)[0];
+                popup_a3bcf06b98d5d8cea4811d9a1b1b2a0d.setContent(html_23fa05b227077b534e31a3e15d0c5168);
+            
+        
+
+        marker_b9f2efdbe625113b6193f636c90863ca.bindPopup(popup_a3bcf06b98d5d8cea4811d9a1b1b2a0d)
+        ;
+
+        
+    
+    
+            marker_b9f2efdbe625113b6193f636c90863ca.bindTooltip(
+                `<div>
+                     Mansfield (2순위)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b9f2efdbe625113b6193f636c90863ca.setIcon(icon_289341581c106e76ee01fa9c514a3477);
+            
+    
+            var marker_e77975353091b23c2a9205775c3d52c7 = L.marker(
+                [-27.5491, 153.0911],
+                {
+}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+            var icon_9ce6a956e61638c4a57636e7e91d643a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2093a8f24c59118f2fdbe5cae08fe095 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b1ac4d0dd8d5cabb23af2af74eb1f5c7 = $(`<div id="html_b1ac4d0dd8d5cabb23af2af74eb1f5c7" style="width: 100.0%; height: 100.0%;"><b>Wishart (2순위)</b><br>안정적인 중산층 동네 [cite: 100, 145]</div>`)[0];
+                popup_2093a8f24c59118f2fdbe5cae08fe095.setContent(html_b1ac4d0dd8d5cabb23af2af74eb1f5c7);
+            
+        
+
+        marker_e77975353091b23c2a9205775c3d52c7.bindPopup(popup_2093a8f24c59118f2fdbe5cae08fe095)
+        ;
+
+        
+    
+    
+            marker_e77975353091b23c2a9205775c3d52c7.bindTooltip(
+                `<div>
+                     Wishart (2순위)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e77975353091b23c2a9205775c3d52c7.setIcon(icon_9ce6a956e61638c4a57636e7e91d643a);
+            
+    
+            var marker_eaf5b75e0697e6b055e0e20357e80c92 = L.marker(
+                [-27.5165, 153.0645],
+                {
+}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+            var icon_7d9c975e704a1735ed88cd04219c511c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2329153080d7b9de2b327515670bb4dd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_244d34aa627375c6cc70f64f46f07657 = $(`<div id="html_244d34aa627375c6cc70f64f46f07657" style="width: 100.0%; height: 100.0%;"><b>Holland Park (3순위)</b><br>시내 및 공항 접근성 최고 [cite: 147, 148]</div>`)[0];
+                popup_2329153080d7b9de2b327515670bb4dd.setContent(html_244d34aa627375c6cc70f64f46f07657);
+            
+        
+
+        marker_eaf5b75e0697e6b055e0e20357e80c92.bindPopup(popup_2329153080d7b9de2b327515670bb4dd)
+        ;
+
+        
+    
+    
+            marker_eaf5b75e0697e6b055e0e20357e80c92.bindTooltip(
+                `<div>
+                     Holland Park (3순위)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_eaf5b75e0697e6b055e0e20357e80c92.setIcon(icon_7d9c975e704a1735ed88cd04219c511c);
+            
+    
+            var marker_2fe2a99f0a36b51b166a78fa30da0934 = L.marker(
+                [-27.5544, 153.0761],
+                {
+}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+            var icon_16afd50b57dbbc3f0f0c093d91d5b1a8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e1c2f7226270fb80b93c36f03291c893 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2b191a5b9f1ebb99afa01a43454aaf14 = $(`<div id="html_2b191a5b9f1ebb99afa01a43454aaf14" style="width: 100.0%; height: 100.0%;"><b>Upper Mount Gravatt</b><br>생활 편의성(Garden City) 최고 [cite: 113, 117]</div>`)[0];
+                popup_e1c2f7226270fb80b93c36f03291c893.setContent(html_2b191a5b9f1ebb99afa01a43454aaf14);
+            
+        
+
+        marker_2fe2a99f0a36b51b166a78fa30da0934.bindPopup(popup_e1c2f7226270fb80b93c36f03291c893)
+        ;
+
+        
+    
+    
+            marker_2fe2a99f0a36b51b166a78fa30da0934.bindTooltip(
+                `<div>
+                     Upper Mount Gravatt
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2fe2a99f0a36b51b166a78fa30da0934.setIcon(icon_16afd50b57dbbc3f0f0c093d91d5b1a8);
+            
+    
+            var marker_75ea14dc5172c3b242b60b851bf9f93c = L.marker(
+                [-27.5694, 153.0081],
+                {
+}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+            var icon_373dd790b203eed10e379bb1e1bf054d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "industry",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b8be5080ea9e2db69f8999c9cf2b8ec7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6c2817df31ecc4f79ceca84c297805a5 = $(`<div id="html_6c2817df31ecc4f79ceca84c297805a5" style="width: 100.0%; height: 100.0%;">Archerfield</div>`)[0];
+                popup_b8be5080ea9e2db69f8999c9cf2b8ec7.setContent(html_6c2817df31ecc4f79ceca84c297805a5);
+            
+        
+
+        marker_75ea14dc5172c3b242b60b851bf9f93c.bindPopup(popup_b8be5080ea9e2db69f8999c9cf2b8ec7)
+        ;
+
+        
+    
+    
+            marker_75ea14dc5172c3b242b60b851bf9f93c.bindTooltip(
+                `<div>
+                     공장 지역: Archerfield
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_75ea14dc5172c3b242b60b851bf9f93c.setIcon(icon_373dd790b203eed10e379bb1e1bf054d);
+            
+    
+            var marker_255f988c7c724f155bfad1a51f06e2cc = L.marker(
+                [-27.5858, 153.0211],
+                {
+}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+            var icon_edbe384d7024beaf03352967abc5954d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "industry",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ec377363f0a1050d083f8667751bacf7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1d9f2a268cbfba9bd46ddf46b8a0376e = $(`<div id="html_1d9f2a268cbfba9bd46ddf46b8a0376e" style="width: 100.0%; height: 100.0%;">Acacia Ridge</div>`)[0];
+                popup_ec377363f0a1050d083f8667751bacf7.setContent(html_1d9f2a268cbfba9bd46ddf46b8a0376e);
+            
+        
+
+        marker_255f988c7c724f155bfad1a51f06e2cc.bindPopup(popup_ec377363f0a1050d083f8667751bacf7)
+        ;
+
+        
+    
+    
+            marker_255f988c7c724f155bfad1a51f06e2cc.bindTooltip(
+                `<div>
+                     공장 지역: Acacia Ridge
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_255f988c7c724f155bfad1a51f06e2cc.setIcon(icon_edbe384d7024beaf03352967abc5954d);
+            
+    
+            var marker_758d6e8fece942ea512821ef685498c1 = L.marker(
+                [-27.5422, 152.9942],
+                {
+}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+            var icon_8bdf38574983795404a6b737b7ac56be = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "industry",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d6940a146c542d4da1a2868addf6aa5a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0e16500139d0d18614d675e3d27b3afc = $(`<div id="html_0e16500139d0d18614d675e3d27b3afc" style="width: 100.0%; height: 100.0%;">Rocklea</div>`)[0];
+                popup_d6940a146c542d4da1a2868addf6aa5a.setContent(html_0e16500139d0d18614d675e3d27b3afc);
+            
+        
+
+        marker_758d6e8fece942ea512821ef685498c1.bindPopup(popup_d6940a146c542d4da1a2868addf6aa5a)
+        ;
+
+        
+    
+    
+            marker_758d6e8fece942ea512821ef685498c1.bindTooltip(
+                `<div>
+                     공장 지역: Rocklea
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_758d6e8fece942ea512821ef685498c1.setIcon(icon_8bdf38574983795404a6b737b7ac56be);
+            
+    
+            var marker_5a15bd8fbf5e4b6aa06100a62e02748e = L.marker(
+                [-27.5564, 153.0336],
+                {
+}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+            var icon_cce9ba3ac8470d5d53f23869f94afd56 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "industry",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_93e8bcf268e6e686d6e3c749567b2919 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_361e84d82b39ff3763e773592340e0cb = $(`<div id="html_361e84d82b39ff3763e773592340e0cb" style="width: 100.0%; height: 100.0%;">Coopers Plains</div>`)[0];
+                popup_93e8bcf268e6e686d6e3c749567b2919.setContent(html_361e84d82b39ff3763e773592340e0cb);
+            
+        
+
+        marker_5a15bd8fbf5e4b6aa06100a62e02748e.bindPopup(popup_93e8bcf268e6e686d6e3c749567b2919)
+        ;
+
+        
+    
+    
+            marker_5a15bd8fbf5e4b6aa06100a62e02748e.bindTooltip(
+                `<div>
+                     공장 지역: Coopers Plains
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5a15bd8fbf5e4b6aa06100a62e02748e.setIcon(icon_cce9ba3ac8470d5d53f23869f94afd56);
+            
+    
+            var marker_1913ead63cb83f78ee3f7904f92a406b = L.marker(
+                [-27.7833, 153.2167],
+                {
+}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+            var icon_ed2be85b7a4c619925f6f18e5e208606 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "warehouse",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_30b7d05aa2e93ae68181230419761cce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_27021610215c5600cb166c197acc4623 = $(`<div id="html_27021610215c5600cb166c197acc4623" style="width: 100.0%; height: 100.0%;"><b>Yatala (야탈라)</b><br>⭐⭐⭐⭐⭐<br>1순위<br><br>최고의 물류 허브, M1 접근성 최고<br>1,000㎡ 창고 매물 가장 많음<br>대형 트럭 접근성 우수</div>`)[0];
+                popup_30b7d05aa2e93ae68181230419761cce.setContent(html_27021610215c5600cb166c197acc4623);
+            
+        
+
+        marker_1913ead63cb83f78ee3f7904f92a406b.bindPopup(popup_30b7d05aa2e93ae68181230419761cce)
+        ;
+
+        
+    
+    
+            marker_1913ead63cb83f78ee3f7904f92a406b.bindTooltip(
+                `<div>
+                     Yatala (야탈라) (1순위)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1913ead63cb83f78ee3f7904f92a406b.setIcon(icon_ed2be85b7a4c619925f6f18e5e208606);
+            
+    
+            var marker_c8bc2236c242c0a2fa64a64e8d16119d = L.marker(
+                [-27.7833, 153.25],
+                {
+}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+            var icon_23c196fb5edd2e17161ebfb02e9d6a11 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "warehouse",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1043ae61653d093539a6259bc40cd370 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a1d7888320ad61737cb16d7ca12df0e0 = $(`<div id="html_a1d7888320ad61737cb16d7ca12df0e0" style="width: 100.0%; height: 100.0%;"><b>Ormeau (오르모)</b><br>⭐⭐⭐⭐⭐<br>1순위<br><br>야탈라 바로 옆, 중형 창고 많음<br>500-2,000㎡ 창고 매물 풍부<br>임대료가 야탈라보다 저렴</div>`)[0];
+                popup_1043ae61653d093539a6259bc40cd370.setContent(html_a1d7888320ad61737cb16d7ca12df0e0);
+            
+        
+
+        marker_c8bc2236c242c0a2fa64a64e8d16119d.bindPopup(popup_1043ae61653d093539a6259bc40cd370)
+        ;
+
+        
+    
+    
+            marker_c8bc2236c242c0a2fa64a64e8d16119d.bindTooltip(
+                `<div>
+                     Ormeau (오르모) (1순위)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c8bc2236c242c0a2fa64a64e8d16119d.setIcon(icon_23c196fb5edd2e17161ebfb02e9d6a11);
+            
+    
+            var marker_f0710d4515150d94a1f7c16c47744ed3 = L.marker(
+                [-27.7333, 153.2],
+                {
+}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+            var icon_445262d109cec8f817224187e54c95b4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "warehouse",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_60db7d1fe1681a914c58b30e964714c1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a1d6fd7511b8dd78ef21bcb04cab3448 = $(`<div id="html_a1d6fd7511b8dd78ef21bcb04cab3448" style="width: 100.0%; height: 100.0%;"><b>Stapylton (스테이플턴)</b><br>⭐⭐⭐⭐⭐<br>1순위<br><br>대형 물류단지 밀집<br>1,000㎡ 창고 매물 다수<br>M1 접근성 최고</div>`)[0];
+                popup_60db7d1fe1681a914c58b30e964714c1.setContent(html_a1d6fd7511b8dd78ef21bcb04cab3448);
+            
+        
+
+        marker_f0710d4515150d94a1f7c16c47744ed3.bindPopup(popup_60db7d1fe1681a914c58b30e964714c1)
+        ;
+
+        
+    
+    
+            marker_f0710d4515150d94a1f7c16c47744ed3.bindTooltip(
+                `<div>
+                     Stapylton (스테이플턴) (1순위)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f0710d4515150d94a1f7c16c47744ed3.setIcon(icon_445262d109cec8f817224187e54c95b4);
+            
+    
+            var marker_1023e709735bd5cb2304f4918f0eaa0e = L.marker(
+                [-27.6833, 153.0833],
+                {
+}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+            var icon_38f463fe12addcbb797b22151a2c40d4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "warehouse",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f77486cd7dd5c72d0c477c821516c34a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_44934b8a7e30d1508ef2656bb337ab4e = $(`<div id="html_44934b8a7e30d1508ef2656bb337ab4e" style="width: 100.0%; height: 100.0%;"><b>Crestmead (크레스트미드)</b><br>⭐⭐⭐⭐<br>2순위<br><br>Logan Motorway 핵심 산업지역<br>신축 창고 비율 높음<br>1,000-5,000㎡ 규모 개발 활발</div>`)[0];
+                popup_f77486cd7dd5c72d0c477c821516c34a.setContent(html_44934b8a7e30d1508ef2656bb337ab4e);
+            
+        
+
+        marker_1023e709735bd5cb2304f4918f0eaa0e.bindPopup(popup_f77486cd7dd5c72d0c477c821516c34a)
+        ;
+
+        
+    
+    
+            marker_1023e709735bd5cb2304f4918f0eaa0e.bindTooltip(
+                `<div>
+                     Crestmead (크레스트미드) (2순위)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1023e709735bd5cb2304f4918f0eaa0e.setIcon(icon_38f463fe12addcbb797b22151a2c40d4);
+            
+    
+            var marker_5fb44307451970b1b43025f9f4c6a3cb = L.marker(
+                [-27.65, 153.1],
+                {
+}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+            var icon_7f8a68181a3d46b24d91979ab43aabda = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "warehouse",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_79c4ef3113493126ff03500de68244e7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_14859967ef2fd2db084ba68a5a0ddebe = $(`<div id="html_14859967ef2fd2db084ba68a5a0ddebe" style="width: 100.0%; height: 100.0%;"><b>Berrinba (베린바)</b><br>⭐⭐⭐⭐<br>2순위<br><br>Logan Motorway 산업단지<br>골드코스트 이동 좋은 위치<br>신축 창고 선호 시 최적</div>`)[0];
+                popup_79c4ef3113493126ff03500de68244e7.setContent(html_14859967ef2fd2db084ba68a5a0ddebe);
+            
+        
+
+        marker_5fb44307451970b1b43025f9f4c6a3cb.bindPopup(popup_79c4ef3113493126ff03500de68244e7)
+        ;
+
+        
+    
+    
+            marker_5fb44307451970b1b43025f9f4c6a3cb.bindTooltip(
+                `<div>
+                     Berrinba (베린바) (2순위)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5fb44307451970b1b43025f9f4c6a3cb.setIcon(icon_7f8a68181a3d46b24d91979ab43aabda);
+            
+    
+            var marker_47da9a5965720d1c789deaf5bf059a04 = L.marker(
+                [-27.6167, 152.9667],
+                {
+}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+            var icon_7cec2718070e8babf15b949c48900e8c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "warehouse",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_09ff752f76c8bbab446fe4deb79aa140 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5af0155b184dee819742e89513347be7 = $(`<div id="html_5af0155b184dee819742e89513347be7" style="width: 100.0%; height: 100.0%;"><b>Larapinta (라라핀타)</b><br>⭐⭐⭐⭐<br>3순위<br><br>브리즈번 남부 고급 산업단지<br>Logan/Ipswich Motorway 접근성<br>현대식 창고·사무실 복합시설</div>`)[0];
+                popup_09ff752f76c8bbab446fe4deb79aa140.setContent(html_5af0155b184dee819742e89513347be7);
+            
+        
+
+        marker_47da9a5965720d1c789deaf5bf059a04.bindPopup(popup_09ff752f76c8bbab446fe4deb79aa140)
+        ;
+
+        
+    
+    
+            marker_47da9a5965720d1c789deaf5bf059a04.bindTooltip(
+                `<div>
+                     Larapinta (라라핀타) (3순위)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_47da9a5965720d1c789deaf5bf059a04.setIcon(icon_7cec2718070e8babf15b949c48900e8c);
+            
+    
+            var marker_63b5067a4343c1388795be1454661c25 = L.marker(
+                [-27.6167, 153.0167],
+                {
+}
+            ).addTo(map_185509d5b94367e1d0f3aad92eb547ca);
+        
+    
+            var icon_1facccda5a0ee0f167d1ad2899baf387 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "warehouse",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_205757bd4d0396df0d9415ffff8c52a5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f6a27b675bbe641cb7a4ba4aa280491f = $(`<div id="html_f6a27b675bbe641cb7a4ba4aa280491f" style="width: 100.0%; height: 100.0%;"><b>Parkinson (파킨슨)</b><br>⭐⭐⭐⭐<br>3순위<br><br>브리즈번 CBD 20km 남쪽<br>Logan Motorway 우수 접근성<br>브리즈번 남쪽 최고 접근성</div>`)[0];
+                popup_205757bd4d0396df0d9415ffff8c52a5.setContent(html_f6a27b675bbe641cb7a4ba4aa280491f);
+            
+        
+
+        marker_63b5067a4343c1388795be1454661c25.bindPopup(popup_205757bd4d0396df0d9415ffff8c52a5)
+        ;
+
+        
+    
+    
+            marker_63b5067a4343c1388795be1454661c25.bindTooltip(
+                `<div>
+                     Parkinson (파킨슨) (3순위)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_63b5067a4343c1388795be1454661c25.setIcon(icon_1facccda5a0ee0f167d1ad2899baf387);
+            
+</script>
+</html>
